@@ -43,6 +43,7 @@ jobs:
 
       - name: Shallow fetch upstream storytold/deckcraft at pinned commit & apply Android port
         run: |
+          git clone --depth 1 https://github.com/storytold/craft-fonts.git craft-fonts
           mkdir -p upstream
           cd upstream
           git init
